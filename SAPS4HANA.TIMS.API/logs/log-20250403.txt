@@ -1,0 +1,72 @@
+2025-04-03 22:32:19.565 +03:00 [INF] Frontend directory found and configured at: C:\Program Files (x86)\SAPS4HANA.TIMS\Frontend
+2025-04-03 22:32:20.238 +03:00 [INF] Application starting...
+2025-04-03 22:32:20.276 +03:00 [INF] Configuration monitoring service started. Initial fiscalization state: enabled
+2025-04-03 22:32:20.420 +03:00 [INF] Now listening on: http://localhost:5000
+2025-04-03 22:32:20.423 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-04-03 22:32:20.428 +03:00 [INF] Hosting environment: Development
+2025-04-03 22:32:20.456 +03:00 [INF] Content root path: D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API
+2025-04-03 22:36:52.426 +03:00 [INF] Application is shutting down...
+2025-04-03 22:36:52.466 +03:00 [INF] Configuration monitoring service stopped
+2025-04-03 22:38:30.181 +03:00 [INF] Frontend directory found and configured at: C:\Program Files (x86)\SAPS4HANA.TIMS\Frontend
+2025-04-03 22:38:30.579 +03:00 [INF] Application starting...
+2025-04-03 22:38:30.602 +03:00 [INF] Configuration monitoring service started. Initial fiscalization state: enabled
+2025-04-03 22:38:30.699 +03:00 [INF] Now listening on: http://localhost:5000
+2025-04-03 22:38:30.701 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-04-03 22:38:30.702 +03:00 [INF] Hosting environment: Development
+2025-04-03 22:38:30.703 +03:00 [INF] Content root path: D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API
+2025-04-03 22:42:24.746 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-04-03 22:42:24.862 +03:00 [INF] Executing endpoint 'Fallback {*path:nonfile}'
+2025-04-03 22:42:25.062 +03:00 [INF] Sending file. Request path: '/index.html'. Physical path: 'C:\Program Files (x86)\SAPS4HANA.TIMS\Frontend\index.html'
+2025-04-03 22:42:25.082 +03:00 [INF] Executed endpoint 'Fallback {*path:nonfile}'
+2025-04-03 22:42:25.095 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/index.html - 200 428 text/html 352.9061ms
+2025-04-03 22:42:25.227 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/assets/index-BhQKEaUj.css - null null
+2025-04-03 22:42:25.231 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/assets/index-Cx071WKn.js - null null
+2025-04-03 22:42:25.253 +03:00 [INF] CORS policy execution successful.
+2025-04-03 22:42:25.253 +03:00 [INF] CORS policy execution successful.
+2025-04-03 22:42:25.326 +03:00 [INF] Sending file. Request path: '/assets/index-BhQKEaUj.css'. Physical path: 'C:\Program Files (x86)\SAPS4HANA.TIMS\Frontend\assets\index-BhQKEaUj.css'
+2025-04-03 22:42:25.333 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/assets/index-BhQKEaUj.css - 200 17451 text/css 106.916ms
+2025-04-03 22:42:25.495 +03:00 [INF] Sending file. Request path: '/assets/index-Cx071WKn.js'. Physical path: 'C:\Program Files (x86)\SAPS4HANA.TIMS\Frontend\assets\index-Cx071WKn.js'
+2025-04-03 22:42:25.500 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/assets/index-Cx071WKn.js - 200 150271 text/javascript 268.9658ms
+2025-04-03 22:42:25.592 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/system/fiscalization/status - null null
+2025-04-03 22:42:25.602 +03:00 [INF] Executing endpoint 'SAPS4HANA.TIMS.API.Controllers.SystemController.GetFiscalizationStatus (SAPS4HANA.TIMS.API)'
+2025-04-03 22:42:25.632 +03:00 [INF] Route matched with {action = "GetFiscalizationStatus", controller = "System"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetFiscalizationStatus() on controller SAPS4HANA.TIMS.API.Controllers.SystemController (SAPS4HANA.TIMS.API).
+2025-04-03 22:42:25.647 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType12`1[[System.Boolean, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-04-03 22:42:25.713 +03:00 [INF] Executed action SAPS4HANA.TIMS.API.Controllers.SystemController.GetFiscalizationStatus (SAPS4HANA.TIMS.API) in 69.2238ms
+2025-04-03 22:42:25.716 +03:00 [INF] Executed endpoint 'SAPS4HANA.TIMS.API.Controllers.SystemController.GetFiscalizationStatus (SAPS4HANA.TIMS.API)'
+2025-04-03 22:42:25.720 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/system/fiscalization/status - 200 null application/json; charset=utf-8 128.0336ms
+2025-04-03 22:42:25.762 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/document/errors - null null
+2025-04-03 22:42:25.777 +03:00 [INF] Executing endpoint 'SAPS4HANA.TIMS.API.Controllers.DocumentController.GetErrorDocuments (SAPS4HANA.TIMS.API)'
+2025-04-03 22:42:25.813 +03:00 [INF] Route matched with {action = "GetErrorDocuments", controller = "Document"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[System.Object]]] GetErrorDocuments() on controller SAPS4HANA.TIMS.API.Controllers.DocumentController (SAPS4HANA.TIMS.API).
+2025-04-03 22:42:25.894 +03:00 [INF] Initializing database tables
+2025-04-03 22:42:25.902 +03:00 [ERR] Error initializing database tables
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at SAPS4HANA.TIMS.Infrastructure.Data.SQLiteContext.InitializeDatabase() in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\Data\SQLiteContext.cs:line 56
+2025-04-03 22:42:25.993 +03:00 [INF] Initializing database tables
+2025-04-03 22:42:25.994 +03:00 [ERR] Error initializing database tables
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at SAPS4HANA.TIMS.Infrastructure.Data.SQLiteContext.InitializeDatabase() in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\Data\SQLiteContext.cs:line 56
+2025-04-03 22:42:26.000 +03:00 [INF] Initializing database tables
+2025-04-03 22:42:26.002 +03:00 [ERR] Error initializing database tables
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at SAPS4HANA.TIMS.Infrastructure.Data.SQLiteContext.InitializeDatabase() in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\Data\SQLiteContext.cs:line 56
+2025-04-03 22:42:26.011 +03:00 [INF] Initializing database tables
+2025-04-03 22:42:26.012 +03:00 [ERR] Error initializing database tables
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at SAPS4HANA.TIMS.Infrastructure.Data.SQLiteContext.InitializeDatabase() in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\Data\SQLiteContext.cs:line 56
+2025-04-03 22:42:26.023 +03:00 [INF] Fetching error documents
+2025-04-03 22:42:26.040 +03:00 [INF] Getting active errors from database
+2025-04-03 22:42:26.044 +03:00 [INF] Opening new database connection to C:\FBtemp\DB\ErrorLog.db
+2025-04-03 22:42:26.647 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/favicon.ico - null null
+2025-04-03 22:42:26.694 +03:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Program Files (x86)\SAPS4HANA.TIMS\Frontend\favicon.ico'
+2025-04-03 22:42:26.703 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/favicon.ico - 200 188660 image/x-icon 55.2148ms
+2025-04-03 22:42:27.009 +03:00 [INF] Initializing database tables
+2025-04-03 22:42:27.033 +03:00 [INF] Database tables initialized successfully
+2025-04-03 22:42:27.042 +03:00 [INF] Database connection opened successfully
+2025-04-03 22:42:27.091 +03:00 [INF] Retrieved 2 active errors
+2025-04-03 22:42:27.094 +03:00 [INF] Found 2 error documents
+2025-04-03 22:42:27.097 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[<>f__AnonymousType6`6[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[SAPS4HANA.TIMS.Core.Models.ErrorSeverity, SAPS4HANA.TIMS.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], SAPS4HANA.TIMS.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-04-03 22:42:27.145 +03:00 [INF] Executed action SAPS4HANA.TIMS.API.Controllers.DocumentController.GetErrorDocuments (SAPS4HANA.TIMS.API) in 1323.1512ms
+2025-04-03 22:42:27.147 +03:00 [INF] Executed endpoint 'SAPS4HANA.TIMS.API.Controllers.DocumentController.GetErrorDocuments (SAPS4HANA.TIMS.API)'
+2025-04-03 22:42:27.150 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/document/errors - 200 null application/json; charset=utf-8 1387.7376ms
+2025-04-03 22:43:00.201 +03:00 [INF] Application is shutting down...
+2025-04-03 22:43:00.240 +03:00 [INF] Configuration monitoring service stopped

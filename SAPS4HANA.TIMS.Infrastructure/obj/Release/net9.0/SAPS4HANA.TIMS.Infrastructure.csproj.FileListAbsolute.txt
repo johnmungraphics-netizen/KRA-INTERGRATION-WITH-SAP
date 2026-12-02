@@ -1,0 +1,76 @@
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.deps.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.csproj.AssemblyReference.cache
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.AssemblyInfoInputs.cache
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.AssemblyInfo.cs
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.csproj.CoreCompileInputs.cache
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HAN.664C40A4.Up2Date
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\refint\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\ref\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.deps.json
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.csproj.AssemblyReference.cache
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.AssemblyInfoInputs.cache
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.AssemblyInfo.cs
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.csproj.CoreCompileInputs.cache
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HAN.664C40A4.Up2Date
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\refint\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra3\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\ref\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.deps.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.csproj.AssemblyReference.cache
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.AssemblyInfoInputs.cache
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.AssemblyInfo.cs
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.csproj.CoreCompileInputs.cache
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HAN.664C40A4.Up2Date
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\refint\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\ref\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.deps.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.csproj.AssemblyReference.cache
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.AssemblyInfoInputs.cache
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.AssemblyInfo.cs
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.csproj.CoreCompileInputs.cache
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HAN.664C40A4.Up2Date
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\refint\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\ref\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.deps.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\bin\Release\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.csproj.AssemblyReference.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.AssemblyInfoInputs.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.AssemblyInfo.cs
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.csproj.CoreCompileInputs.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HAN.664C40A4.Up2Date
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\refint\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\ref\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Infrastructure\obj\Release\net9.0\SAPS4HANA.TIMS.Infrastructure.sourcelink.json

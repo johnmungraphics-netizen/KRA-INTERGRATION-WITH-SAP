@@ -1,0 +1,6 @@
+@SAPS4HANA.TIMS.API_HostAddress = http://localhost:5207
+
+GET {{SAPS4HANA.TIMS.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

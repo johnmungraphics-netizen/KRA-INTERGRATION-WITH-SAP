@@ -1,0 +1,229 @@
+[
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.ConfigurationController",
+    "Method": "GetConfiguration",
+    "RelativePath": "api/configuration",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.ConfigurationController",
+    "Method": "UpdateConfiguration",
+    "RelativePath": "api/configuration",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SAPS4HANA.TIMS.API.Controllers.ConfigurationUpdateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.ConfigurationController",
+    "Method": "GetDocTypes",
+    "RelativePath": "api/configuration/doctypes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.ConfigurationController",
+    "Method": "UpdateDocTypes",
+    "RelativePath": "api/configuration/doctypes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SAPS4HANA.TIMS.Core.Models.DocumentTypesRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.DocumentController",
+    "Method": "DeleteDocument",
+    "RelativePath": "api/Document/{docNum}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "docNum",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.DocumentController",
+    "Method": "GetDocumentStatus",
+    "RelativePath": "api/Document/{docNum}/status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "docNum",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SAPS4HANA.TIMS.Infrastructure.Data.Repositories.DocumentStatus",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.DocumentController",
+    "Method": "GetCompletedDocuments",
+    "RelativePath": "api/Document/completed",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.DocumentController",
+    "Method": "GetErrorDocuments",
+    "RelativePath": "api/Document/errors",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.DocumentController",
+    "Method": "GetPendingDocuments",
+    "RelativePath": "api/Document/pending",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.ErrorLogController",
+    "Method": "GetErrors",
+    "RelativePath": "api/errorlog",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "count",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SAPS4HANA.TIMS.Core.Models.ErrorLog, SAPS4HANA.TIMS.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.StatusController",
+    "Method": "GetSystemStatus",
+    "RelativePath": "api/Status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "SAPS4HANA.TIMS.API.Controllers.SystemStatus",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.SystemController",
+    "Method": "GetFiscalizationStatus",
+    "RelativePath": "api/system/fiscalization/status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SAPS4HANA.TIMS.API.Controllers.SystemController",
+    "Method": "ToggleFiscalization",
+    "RelativePath": "api/system/fiscalization/toggle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SAPS4HANA.TIMS.API.Controllers.SystemController\u002BToggleRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

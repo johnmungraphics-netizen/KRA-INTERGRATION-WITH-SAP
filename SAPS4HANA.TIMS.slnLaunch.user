@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "SAPS4HANA.TIMS.Service\\SAPS4HANA.TIMS.Service.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SAPS4HANA.TIMS.API\\SAPS4HANA.TIMS.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

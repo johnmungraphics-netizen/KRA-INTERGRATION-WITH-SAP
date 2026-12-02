@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "oILTR82ytkFBhbdopEj9IjGX0aogyv5mpbdgqJ5erTw=",
+  "Source": "SAPS4HANA.TIMS.API",
+  "BasePath": "_content/SAPS4HANA.TIMS.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

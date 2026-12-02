@@ -1,0 +1,669 @@
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.deps.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.runtimeconfig.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.Development.service.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.service.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.exe
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.api.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.Development.api.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.staticwebassets.endpoints.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.exe
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.deps.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.runtimeconfig.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Dapper.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\DevExpress.Data.v24.2.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\DevExpress.Xpo.v24.2.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Extensions.Hosting.WindowsServices.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Extensions.Http.Polly.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Polly.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Polly.Core.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Polly.Extensions.Http.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\QRCoder.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.AspNetCore.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Extensions.Hosting.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Extensions.Logging.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Extensions.Logging.File.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Formatting.Compact.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Settings.Configuration.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.Async.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.Console.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.Debug.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.File.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.RollingFile.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.Private.Windows.Core.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.Http.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.NetFramingBase.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.NetTcp.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.Primitives.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceProcess.ServiceController.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zxing.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.Http.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.NetTcp.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.Primitives.resources.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.ServiceProcess.ServiceController.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.csproj.AssemblyReference.cache
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.AssemblyInfoInputs.cache
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.AssemblyInfo.cs
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.csproj.CoreCompileInputs.cache
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.MvcApplicationPartsAssemblyInfo.cs
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.MvcApplicationPartsAssemblyInfo.cache
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\scopedcss\bundle\SAPS4HANA.TIMS.API.styles.css
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.build.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.development.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.SAPS4HANA.TIMS.API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.SAPS4HANA.TIMS.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.build.SAPS4HANA.TIMS.API.props
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.SAPS4HANA.TIMS.API.props
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.SAPS4HANA.TIMS.API.props
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.pack.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HAN.160DB443.Up2Date
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\refint\SAPS4HANA.TIMS.API.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.genruntimeconfig.cache
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\ref\SAPS4HANA.TIMS.API.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.Development.service.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.service.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.api.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.Development.api.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.staticwebassets.endpoints.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.deps.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.runtimeconfig.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.exe
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.exe
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.deps.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.runtimeconfig.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Dapper.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\DevExpress.Data.v24.2.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\DevExpress.Xpo.v24.2.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Extensions.Hosting.WindowsServices.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Extensions.Http.Polly.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Polly.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Polly.Core.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Polly.Extensions.Http.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\QRCoder.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.AspNetCore.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Extensions.Hosting.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Extensions.Logging.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Extensions.Logging.File.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Formatting.Compact.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Settings.Configuration.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.Async.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.Console.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.Debug.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.File.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.RollingFile.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.Private.Windows.Core.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.Http.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.NetFramingBase.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.NetTcp.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.Primitives.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceProcess.ServiceController.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zxing.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.ServiceProcess.ServiceController.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.csproj.AssemblyReference.cache
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.AssemblyInfoInputs.cache
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.AssemblyInfo.cs
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.csproj.CoreCompileInputs.cache
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.MvcApplicationPartsAssemblyInfo.cs
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.MvcApplicationPartsAssemblyInfo.cache
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\scopedcss\bundle\SAPS4HANA.TIMS.API.styles.css
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.build.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.development.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.SAPS4HANA.TIMS.API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.SAPS4HANA.TIMS.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.build.SAPS4HANA.TIMS.API.props
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.SAPS4HANA.TIMS.API.props
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.SAPS4HANA.TIMS.API.props
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.pack.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HAN.160DB443.Up2Date
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\refint\SAPS4HANA.TIMS.API.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.genruntimeconfig.cache
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\ref\SAPS4HANA.TIMS.API.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.Development.service.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.service.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.api.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.Development.api.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.staticwebassets.endpoints.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.deps.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.runtimeconfig.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.exe
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.exe
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.deps.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.runtimeconfig.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Dapper.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\DevExpress.Data.v24.2.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\DevExpress.Xpo.v24.2.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Extensions.Hosting.WindowsServices.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Extensions.Http.Polly.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Polly.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Polly.Core.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Polly.Extensions.Http.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\QRCoder.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.AspNetCore.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Extensions.Hosting.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Extensions.Logging.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Extensions.Logging.File.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Formatting.Compact.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Settings.Configuration.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.Async.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.Console.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.Debug.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.File.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.RollingFile.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.Private.Windows.Core.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.Http.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.NetFramingBase.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.NetTcp.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.Primitives.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceProcess.ServiceController.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zxing.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.Http.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.NetTcp.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.Primitives.resources.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.ServiceProcess.ServiceController.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.csproj.AssemblyReference.cache
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.AssemblyInfoInputs.cache
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.AssemblyInfo.cs
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.csproj.CoreCompileInputs.cache
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.MvcApplicationPartsAssemblyInfo.cs
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.MvcApplicationPartsAssemblyInfo.cache
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\scopedcss\bundle\SAPS4HANA.TIMS.API.styles.css
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.build.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.development.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.SAPS4HANA.TIMS.API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.SAPS4HANA.TIMS.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.build.SAPS4HANA.TIMS.API.props
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.SAPS4HANA.TIMS.API.props
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.SAPS4HANA.TIMS.API.props
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.pack.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HAN.160DB443.Up2Date
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\refint\SAPS4HANA.TIMS.API.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.genruntimeconfig.cache
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\ref\SAPS4HANA.TIMS.API.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\refint\SAPS4HANA.TIMS.API.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.Development.service.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.service.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.api.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\appsettings.Development.api.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.staticwebassets.endpoints.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.deps.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.runtimeconfig.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.exe
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.exe
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.deps.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.runtimeconfig.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.API.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Dapper.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\DevExpress.Data.v24.2.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\DevExpress.Xpo.v24.2.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Extensions.Hosting.WindowsServices.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Extensions.Http.Polly.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Polly.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Polly.Core.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Polly.Extensions.Http.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\QRCoder.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.AspNetCore.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Extensions.Hosting.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Extensions.Logging.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Extensions.Logging.File.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Formatting.Compact.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Settings.Configuration.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.Async.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.Console.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.Debug.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.File.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Serilog.Sinks.RollingFile.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.Private.Windows.Core.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.Http.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.NetFramingBase.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.NetTcp.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceModel.Primitives.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\System.ServiceProcess.ServiceController.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zxing.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.Http.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.NetFramingBase.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.NetTcp.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\cs\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\de\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\es\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\fr\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\it\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ja\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ko\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pl\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\pt-BR\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\ru\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\tr\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hans\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\zh-Hant\System.ServiceModel.Primitives.resources.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.ServiceProcess.ServiceController.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\bin\Debug\net9.0\SAPS4HANA.TIMS.Service.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.csproj.AssemblyReference.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.AssemblyInfoInputs.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.AssemblyInfo.cs
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.csproj.CoreCompileInputs.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.MvcApplicationPartsAssemblyInfo.cs
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.MvcApplicationPartsAssemblyInfo.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\scopedcss\bundle\SAPS4HANA.TIMS.API.styles.css
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.build.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.development.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.SAPS4HANA.TIMS.API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.SAPS4HANA.TIMS.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.build.SAPS4HANA.TIMS.API.props
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.SAPS4HANA.TIMS.API.props
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.SAPS4HANA.TIMS.API.props
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\staticwebassets.pack.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HAN.160DB443.Up2Date
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.genruntimeconfig.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\ref\SAPS4HANA.TIMS.API.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.API\obj\Debug\net9.0\SAPS4HANA.TIMS.API.sourcelink.json

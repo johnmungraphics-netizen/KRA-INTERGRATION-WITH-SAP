@@ -1,0 +1,69 @@
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.deps.json
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.csproj.AssemblyReference.cache
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.AssemblyInfoInputs.cache
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.AssemblyInfo.cs
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.csproj.CoreCompileInputs.cache
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HAN.08458CB7.Up2Date
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\refint\SAPS4HANA.TIMS.Devices.dll
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.pdb
+D:\kra\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\ref\SAPS4HANA.TIMS.Devices.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.deps.json
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.csproj.AssemblyReference.cache
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.AssemblyInfoInputs.cache
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.AssemblyInfo.cs
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.csproj.CoreCompileInputs.cache
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HAN.08458CB7.Up2Date
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\refint\SAPS4HANA.TIMS.Devices.dll
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.pdb
+D:\kra3 - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\ref\SAPS4HANA.TIMS.Devices.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.deps.json
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.csproj.AssemblyReference.cache
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.AssemblyInfoInputs.cache
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.AssemblyInfo.cs
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.csproj.CoreCompileInputs.cache
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HAN.08458CB7.Up2Date
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\refint\SAPS4HANA.TIMS.Devices.dll
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.pdb
+D:\kra3 - Copy - Copy\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\ref\SAPS4HANA.TIMS.Devices.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.csproj.AssemblyReference.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.GeneratedMSBuildEditorConfig.editorconfig
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.AssemblyInfoInputs.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.AssemblyInfo.cs
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.csproj.CoreCompileInputs.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\refint\SAPS4HANA.TIMS.Devices.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.deps.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Devices.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Core.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\bin\Debug\net9.0\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HAN.08458CB7.Up2Date
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\ref\SAPS4HANA.TIMS.Devices.dll
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\obj\Debug\net9.0\SAPS4HANA.TIMS.Devices.sourcelink.json

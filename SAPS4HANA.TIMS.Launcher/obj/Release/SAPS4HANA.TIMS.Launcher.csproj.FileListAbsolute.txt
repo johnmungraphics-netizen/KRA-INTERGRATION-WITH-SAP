@@ -1,0 +1,14 @@
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\obj\Release\SAPS4HANA.TIMS.Launcher.csproj.AssemblyReference.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\bin\Release\SAPS4HANA.TIMS.Launcher.exe.config
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\bin\Release\SAPS4HANA.TIMS.Launcher.exe.manifest
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\bin\Release\SAPS4HANA.TIMS.Launcher.application
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\bin\Release\SAPS4HANA.TIMS.Launcher.exe
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\bin\Release\SAPS4HANA.TIMS.Launcher.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\obj\Release\SAPS4HANA.TIMS.Launcher.LauncherForm.resources
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\obj\Release\SAPS4HANA.TIMS.Launcher.Properties.Resources.resources
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\obj\Release\SAPS4HANA.TIMS.Launcher.csproj.GenerateResource.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\obj\Release\SAPS4HANA.TIMS.Launcher.csproj.CoreCompileInputs.cache
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\obj\Release\SAPS4HANA.TIMS.Launcher.exe.manifest
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\obj\Release\SAPS4HANA.TIMS.Launcher.application
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\obj\Release\SAPS4HANA.TIMS.Launcher.exe
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Launcher\obj\Release\SAPS4HANA.TIMS.Launcher.pdb

@@ -1,0 +1,7 @@
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Installer\Published\Service\appsettings.Development.service.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Installer\Published\Service\appsettings.service.json
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Installer\Published\Service\SAPS4HANA.TIMS.Service.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Installer\Published\Service\SAPS4HANA.TIMS.Devices.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Installer\Published\Service\SAPS4HANA.TIMS.Infrastructure.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Installer\Published\Service\SAPS4HANA.TIMS.Core.pdb
+D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Installer\Published\Service\SAPS4HANA.TIMS.Service.exe

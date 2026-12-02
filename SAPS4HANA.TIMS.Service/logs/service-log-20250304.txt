@@ -1,0 +1,387 @@
+2025-03-04 21:19:14.974 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:19:15.048 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:19:15.068 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:15.083 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:15.128 +03:00 [INF] Configuration monitoring service started. Initial fiscalization state: enabled
+2025-03-04 21:19:15.130 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-03-04 21:19:15.131 +03:00 [INF] Hosting environment: Development
+2025-03-04 21:19:15.132 +03:00 [INF] Content root path: D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Service
+2025-03-04 21:19:17.008 +03:00 [INF] Received HTTP response headers after 1916.3504ms - 200
+2025-03-04 21:19:17.058 +03:00 [INF] End processing HTTP request after 2003.0387ms - 200
+2025-03-04 21:19:17.068 +03:00 [INF] Response status code: OK
+2025-03-04 21:19:17.071 +03:00 [INF] Raw response content: [{"docno":"KE00000721","docdate":"2025-02-01","customer_code":"0001008042","tax_id":"A005867022A","net_value":1498836.21,"currency":"KES","doctype":"CN","vattotal":239813.79,"basedoc":"","basecuin":"","items":[{"docno":"KE00000721","item_no":10,"material":"000000200101002998","description":"Glyphosate IPA 480g/L SL SA 1L/D","quantity":3000.000,"unit_price":579.55,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":1738650.00,"discount_percent":0}]},{"docno":"KE00000722","docdate":"2025-03-01","customer_code":"0001008042","tax_id":"A005867022A","net_value":10344.83,"currency":"KES","doctype":"CN","vattotal":1655.17,"basedoc":"","basecuin":"","items":[{"docno":"KE00000722","item_no":10,"material":"000000200101002991","description":"Glyphosate IPA 480g/L SL SA 5L/D","quantity":3000.000,"unit_price":20.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":60000.00,"discount_percent":0}]},{"docno":"KE00000723","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":3000.00,"currency":"KES","doctype":"CN","vattotal":0,"basedoc":"","basecuin":"","items":[{"docno":"KE00000723","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":3.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":3000.00,"discount_percent":0}]},{"docno":"KE00000724","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":3000.00,"currency":"KES","doctype":"IN","vattotal":0,"basedoc":"KE00000723","basecuin":"","items":[{"docno":"KE00000724","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":3.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":3000.00,"discount_percent":0}]},{"docno":"KE00000725","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":9051.72,"currency":"KES","doctype":"CN","vattotal":1448.28,"basedoc":"","basecuin":"","items":[{"docno":"KE00000725","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":3.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":10500.00,"discount_percent":0}]},{"docno":"KE00000726","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":9051.72,"currency":"KES","doctype":"IN","vattotal":1448.28,"basedoc":"KE00000725","basecuin":"","items":[{"docno":"KE00000726","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":3.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":10500.00,"discount_percent":0}]},{"docno":"KE00000719","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":301724.14,"currency":"KES","doctype":"CN","vattotal":48275.86,"basedoc":"","basecuin":"","items":[{"docno":"KE00000719","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":100.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":350000.00,"discount_percent":0}]},{"docno":"KE00000720","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":100000.00,"currency":"KES","doctype":"CN","vattotal":0,"basedoc":"","basecuin":"","items":[{"docno":"KE00000720","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":100.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":100000.00,"discount_percent":0}]}]
+2025-03-04 21:19:17.167 +03:00 [INF] Successfully retrieved 8 pending documents
+2025-03-04 21:19:17.169 +03:00 [INF] Found 8 pending documents.
+2025-03-04 21:19:17.171 +03:00 [INF] Starting processing for document KE00000721
+2025-03-04 21:19:17.457 +03:00 [INF] Starting fiscalization for document KE00000721
+2025-03-04 21:19:17.473 +03:00 [INF] Opening new database connection to C:\FBtemp\DB\ErrorLog.db
+2025-03-04 21:19:18.108 +03:00 [INF] Initializing database tables
+2025-03-04 21:19:18.300 +03:00 [INF] Database tables initialized successfully
+2025-03-04 21:19:18.302 +03:00 [INF] Database connection opened successfully
+2025-03-04 21:19:18.331 +03:00 [INF] Logged new error for document KE00000721: Credit note must reference base invoice CUIN
+2025-03-04 21:19:18.333 +03:00 [ERR] Failed to fiscalize document KE00000721
+System.InvalidOperationException: Credit note must reference base invoice CUIN
+   at SAPS4HANA.TIMS.Devices.Devices.DTR.DTRCommunication.GenerateCommandFile(Document document) in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\Devices\DTR\DTRCommunication.cs:line 406
+   at SAPS4HANA.TIMS.Devices.Devices.DTR.DTRCommunication.FiscalizeDocument(Document document) in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\Devices\DTR\DTRCommunication.cs:line 72
+2025-03-04 21:19:18.376 +03:00 [WRN] Document KE00000721 fiscalization failed: Credit note must reference base invoice CUIN
+2025-03-04 21:19:18.403 +03:00 [INF] Start processing HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:18.405 +03:00 [INF] Sending HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:18.847 +03:00 [INF] Received HTTP response headers after 440.281ms - 201
+2025-03-04 21:19:18.849 +03:00 [INF] End processing HTTP request after 447.0134ms - 201
+2025-03-04 21:19:18.852 +03:00 [WRN] Failed to mark document KE00000721 as failed: {"TYPE":"S","ID":"ZFI","NUMBER":1,"MESSAGE":"Document KE00000721 created for fiscalization","LOG_NO":"","LOG_MSG_NO":0,"MESSAGE_V1":"KE00000721","MESSAGE_V2":"","MESSAGE_V3":"","MESSAGE_V4":"","PARAMETER":"","ROW":0,"FIELD":"","SYSTEM":""}
+2025-03-04 21:19:18.855 +03:00 [ERR] Failed to mark document KE00000721 as failed in SAP. Stopping processing.
+2025-03-04 21:19:18.858 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:19:28.878 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:19:28.880 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:19:28.883 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:28.885 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:31.697 +03:00 [INF] Received HTTP response headers after 2808.5934ms - 200
+2025-03-04 21:19:31.701 +03:00 [INF] End processing HTTP request after 2817.5249ms - 200
+2025-03-04 21:19:31.705 +03:00 [INF] Response status code: OK
+2025-03-04 21:19:31.708 +03:00 [INF] Raw response content: [{"docno":"KE00000722","docdate":"2025-03-01","customer_code":"0001008042","tax_id":"A005867022A","net_value":10344.83,"currency":"KES","doctype":"CN","vattotal":1655.17,"basedoc":"","basecuin":"","items":[{"docno":"KE00000722","item_no":10,"material":"000000200101002991","description":"Glyphosate IPA 480g/L SL SA 5L/D","quantity":3000.000,"unit_price":20.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":60000.00,"discount_percent":0}]},{"docno":"KE00000723","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":3000.00,"currency":"KES","doctype":"CN","vattotal":0,"basedoc":"","basecuin":"","items":[{"docno":"KE00000723","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":3.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":3000.00,"discount_percent":0}]},{"docno":"KE00000724","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":3000.00,"currency":"KES","doctype":"IN","vattotal":0,"basedoc":"KE00000723","basecuin":"","items":[{"docno":"KE00000724","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":3.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":3000.00,"discount_percent":0}]},{"docno":"KE00000725","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":9051.72,"currency":"KES","doctype":"CN","vattotal":1448.28,"basedoc":"","basecuin":"","items":[{"docno":"KE00000725","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":3.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":10500.00,"discount_percent":0}]},{"docno":"KE00000726","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":9051.72,"currency":"KES","doctype":"IN","vattotal":1448.28,"basedoc":"KE00000725","basecuin":"","items":[{"docno":"KE00000726","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":3.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":10500.00,"discount_percent":0}]},{"docno":"KE00000719","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":301724.14,"currency":"KES","doctype":"CN","vattotal":48275.86,"basedoc":"","basecuin":"","items":[{"docno":"KE00000719","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":100.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":350000.00,"discount_percent":0}]},{"docno":"KE00000720","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":100000.00,"currency":"KES","doctype":"CN","vattotal":0,"basedoc":"","basecuin":"","items":[{"docno":"KE00000720","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":100.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":100000.00,"discount_percent":0}]}]
+2025-03-04 21:19:31.735 +03:00 [INF] Successfully retrieved 7 pending documents
+2025-03-04 21:19:31.736 +03:00 [INF] Found 7 pending documents.
+2025-03-04 21:19:31.738 +03:00 [INF] Starting processing for document KE00000722
+2025-03-04 21:19:31.740 +03:00 [INF] Starting fiscalization for document KE00000722
+2025-03-04 21:19:31.750 +03:00 [INF] Logged new error for document KE00000722: Credit note must reference base invoice CUIN
+2025-03-04 21:19:31.751 +03:00 [ERR] Failed to fiscalize document KE00000722
+System.InvalidOperationException: Credit note must reference base invoice CUIN
+   at SAPS4HANA.TIMS.Devices.Devices.DTR.DTRCommunication.GenerateCommandFile(Document document) in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\Devices\DTR\DTRCommunication.cs:line 406
+   at SAPS4HANA.TIMS.Devices.Devices.DTR.DTRCommunication.FiscalizeDocument(Document document) in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\Devices\DTR\DTRCommunication.cs:line 72
+2025-03-04 21:19:31.762 +03:00 [WRN] Document KE00000722 fiscalization failed: Credit note must reference base invoice CUIN
+2025-03-04 21:19:31.765 +03:00 [INF] Start processing HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:31.768 +03:00 [INF] Sending HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:32.205 +03:00 [INF] Received HTTP response headers after 434.8718ms - 201
+2025-03-04 21:19:32.213 +03:00 [INF] End processing HTTP request after 447.8217ms - 201
+2025-03-04 21:19:32.223 +03:00 [WRN] Failed to mark document KE00000722 as failed: {"TYPE":"S","ID":"ZFI","NUMBER":1,"MESSAGE":"Document KE00000722 created for fiscalization","LOG_NO":"","LOG_MSG_NO":0,"MESSAGE_V1":"KE00000722","MESSAGE_V2":"","MESSAGE_V3":"","MESSAGE_V4":"","PARAMETER":"","ROW":0,"FIELD":"","SYSTEM":""}
+2025-03-04 21:19:32.232 +03:00 [ERR] Failed to mark document KE00000722 as failed in SAP. Stopping processing.
+2025-03-04 21:19:32.238 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:19:42.240 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:19:42.242 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:19:42.245 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:42.247 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:43.132 +03:00 [INF] Received HTTP response headers after 882.2517ms - 200
+2025-03-04 21:19:43.134 +03:00 [INF] End processing HTTP request after 889.5953ms - 200
+2025-03-04 21:19:43.141 +03:00 [INF] Response status code: OK
+2025-03-04 21:19:43.144 +03:00 [INF] Raw response content: [{"docno":"KE00000723","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":3000.00,"currency":"KES","doctype":"CN","vattotal":0,"basedoc":"","basecuin":"","items":[{"docno":"KE00000723","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":3.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":3000.00,"discount_percent":0}]},{"docno":"KE00000724","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":3000.00,"currency":"KES","doctype":"IN","vattotal":0,"basedoc":"KE00000723","basecuin":"","items":[{"docno":"KE00000724","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":3.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":3000.00,"discount_percent":0}]},{"docno":"KE00000725","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":9051.72,"currency":"KES","doctype":"CN","vattotal":1448.28,"basedoc":"","basecuin":"","items":[{"docno":"KE00000725","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":3.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":10500.00,"discount_percent":0}]},{"docno":"KE00000726","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":9051.72,"currency":"KES","doctype":"IN","vattotal":1448.28,"basedoc":"KE00000725","basecuin":"","items":[{"docno":"KE00000726","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":3.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":10500.00,"discount_percent":0}]},{"docno":"KE00000719","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":301724.14,"currency":"KES","doctype":"CN","vattotal":48275.86,"basedoc":"","basecuin":"","items":[{"docno":"KE00000719","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":100.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":350000.00,"discount_percent":0}]},{"docno":"KE00000720","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":100000.00,"currency":"KES","doctype":"CN","vattotal":0,"basedoc":"","basecuin":"","items":[{"docno":"KE00000720","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":100.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":100000.00,"discount_percent":0}]}]
+2025-03-04 21:19:43.164 +03:00 [INF] Successfully retrieved 6 pending documents
+2025-03-04 21:19:43.166 +03:00 [INF] Found 6 pending documents.
+2025-03-04 21:19:43.172 +03:00 [INF] Starting processing for document KE00000723
+2025-03-04 21:19:43.181 +03:00 [INF] Logged new error for document KE00000723: HSCode required for Line 10 with non-16% VAT
+2025-03-04 21:19:43.183 +03:00 [WRN] Document KE00000723 validation failed: HSCode required for Line 10 with non-16% VAT
+2025-03-04 21:19:43.189 +03:00 [INF] Start processing HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:43.191 +03:00 [INF] Sending HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:43.628 +03:00 [INF] Received HTTP response headers after 433.2884ms - 201
+2025-03-04 21:19:43.631 +03:00 [INF] End processing HTTP request after 441.706ms - 201
+2025-03-04 21:19:43.633 +03:00 [WRN] Failed to mark document KE00000723 as failed: {"TYPE":"S","ID":"ZFI","NUMBER":1,"MESSAGE":"Document KE00000723 created for fiscalization","LOG_NO":"","LOG_MSG_NO":0,"MESSAGE_V1":"KE00000723","MESSAGE_V2":"","MESSAGE_V3":"","MESSAGE_V4":"","PARAMETER":"","ROW":0,"FIELD":"","SYSTEM":""}
+2025-03-04 21:19:43.635 +03:00 [ERR] Failed to mark document KE00000723 as failed in SAP. Stopping processing.
+2025-03-04 21:19:43.637 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:19:53.643 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:19:53.645 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:19:53.648 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:53.650 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:54.672 +03:00 [INF] Received HTTP response headers after 1019.5308ms - 200
+2025-03-04 21:19:54.681 +03:00 [INF] End processing HTTP request after 1032.8448ms - 200
+2025-03-04 21:19:54.689 +03:00 [INF] Response status code: OK
+2025-03-04 21:19:54.693 +03:00 [INF] Raw response content: [{"docno":"KE00000724","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":3000.00,"currency":"KES","doctype":"IN","vattotal":0,"basedoc":"KE00000723","basecuin":"","items":[{"docno":"KE00000724","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":3.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":3000.00,"discount_percent":0}]},{"docno":"KE00000725","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":9051.72,"currency":"KES","doctype":"CN","vattotal":1448.28,"basedoc":"","basecuin":"","items":[{"docno":"KE00000725","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":3.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":10500.00,"discount_percent":0}]},{"docno":"KE00000726","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":9051.72,"currency":"KES","doctype":"IN","vattotal":1448.28,"basedoc":"KE00000725","basecuin":"","items":[{"docno":"KE00000726","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":3.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":10500.00,"discount_percent":0}]},{"docno":"KE00000719","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":301724.14,"currency":"KES","doctype":"CN","vattotal":48275.86,"basedoc":"","basecuin":"","items":[{"docno":"KE00000719","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":100.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":350000.00,"discount_percent":0}]},{"docno":"KE00000720","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":100000.00,"currency":"KES","doctype":"CN","vattotal":0,"basedoc":"","basecuin":"","items":[{"docno":"KE00000720","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":100.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":100000.00,"discount_percent":0}]}]
+2025-03-04 21:19:54.716 +03:00 [INF] Successfully retrieved 5 pending documents
+2025-03-04 21:19:54.721 +03:00 [INF] Found 5 pending documents.
+2025-03-04 21:19:54.723 +03:00 [INF] Starting processing for document KE00000724
+2025-03-04 21:19:54.733 +03:00 [INF] Logged new error for document KE00000724: HSCode required for Line 10 with non-16% VAT
+2025-03-04 21:19:54.734 +03:00 [WRN] Document KE00000724 validation failed: HSCode required for Line 10 with non-16% VAT
+2025-03-04 21:19:54.738 +03:00 [INF] Start processing HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:54.746 +03:00 [INF] Sending HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:19:55.183 +03:00 [INF] Received HTTP response headers after 433.0707ms - 201
+2025-03-04 21:19:55.195 +03:00 [INF] End processing HTTP request after 456.8453ms - 201
+2025-03-04 21:19:55.216 +03:00 [WRN] Failed to mark document KE00000724 as failed: {"TYPE":"S","ID":"ZFI","NUMBER":1,"MESSAGE":"Document KE00000724 created for fiscalization","LOG_NO":"","LOG_MSG_NO":0,"MESSAGE_V1":"KE00000724","MESSAGE_V2":"","MESSAGE_V3":"","MESSAGE_V4":"","PARAMETER":"","ROW":0,"FIELD":"","SYSTEM":""}
+2025-03-04 21:19:55.226 +03:00 [ERR] Failed to mark document KE00000724 as failed in SAP. Stopping processing.
+2025-03-04 21:19:55.230 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:20:05.234 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:20:05.236 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:20:05.239 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:05.242 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:05.717 +03:00 [INF] Received HTTP response headers after 472.4091ms - 200
+2025-03-04 21:20:05.726 +03:00 [INF] End processing HTTP request after 486.819ms - 200
+2025-03-04 21:20:05.732 +03:00 [INF] Response status code: OK
+2025-03-04 21:20:05.737 +03:00 [INF] Raw response content: [{"docno":"KE00000725","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":9051.72,"currency":"KES","doctype":"CN","vattotal":1448.28,"basedoc":"","basecuin":"","items":[{"docno":"KE00000725","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":3.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":10500.00,"discount_percent":0}]},{"docno":"KE00000726","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":9051.72,"currency":"KES","doctype":"IN","vattotal":1448.28,"basedoc":"KE00000725","basecuin":"","items":[{"docno":"KE00000726","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":3.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":10500.00,"discount_percent":0}]},{"docno":"KE00000719","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":301724.14,"currency":"KES","doctype":"CN","vattotal":48275.86,"basedoc":"","basecuin":"","items":[{"docno":"KE00000719","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":100.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":350000.00,"discount_percent":0}]},{"docno":"KE00000720","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":100000.00,"currency":"KES","doctype":"CN","vattotal":0,"basedoc":"","basecuin":"","items":[{"docno":"KE00000720","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":100.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":100000.00,"discount_percent":0}]}]
+2025-03-04 21:20:05.750 +03:00 [INF] Successfully retrieved 4 pending documents
+2025-03-04 21:20:05.755 +03:00 [INF] Found 4 pending documents.
+2025-03-04 21:20:05.757 +03:00 [INF] Starting processing for document KE00000725
+2025-03-04 21:20:05.760 +03:00 [INF] Starting fiscalization for document KE00000725
+2025-03-04 21:20:05.768 +03:00 [INF] Logged new error for document KE00000725: Credit note must reference base invoice CUIN
+2025-03-04 21:20:05.769 +03:00 [ERR] Failed to fiscalize document KE00000725
+System.InvalidOperationException: Credit note must reference base invoice CUIN
+   at SAPS4HANA.TIMS.Devices.Devices.DTR.DTRCommunication.GenerateCommandFile(Document document) in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\Devices\DTR\DTRCommunication.cs:line 406
+   at SAPS4HANA.TIMS.Devices.Devices.DTR.DTRCommunication.FiscalizeDocument(Document document) in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\Devices\DTR\DTRCommunication.cs:line 72
+2025-03-04 21:20:05.778 +03:00 [WRN] Document KE00000725 fiscalization failed: Credit note must reference base invoice CUIN
+2025-03-04 21:20:05.780 +03:00 [INF] Start processing HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:05.784 +03:00 [INF] Sending HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:06.213 +03:00 [INF] Received HTTP response headers after 425.8468ms - 201
+2025-03-04 21:20:06.221 +03:00 [INF] End processing HTTP request after 440.8182ms - 201
+2025-03-04 21:20:06.230 +03:00 [WRN] Failed to mark document KE00000725 as failed: {"TYPE":"S","ID":"ZFI","NUMBER":1,"MESSAGE":"Document KE00000725 created for fiscalization","LOG_NO":"","LOG_MSG_NO":0,"MESSAGE_V1":"KE00000725","MESSAGE_V2":"","MESSAGE_V3":"","MESSAGE_V4":"","PARAMETER":"","ROW":0,"FIELD":"","SYSTEM":""}
+2025-03-04 21:20:06.235 +03:00 [ERR] Failed to mark document KE00000725 as failed in SAP. Stopping processing.
+2025-03-04 21:20:06.241 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:20:16.257 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:20:16.263 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:20:16.283 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:16.300 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:16.767 +03:00 [INF] Received HTTP response headers after 458.7443ms - 200
+2025-03-04 21:20:16.769 +03:00 [INF] End processing HTTP request after 485.7297ms - 200
+2025-03-04 21:20:16.772 +03:00 [INF] Response status code: OK
+2025-03-04 21:20:16.773 +03:00 [INF] Raw response content: [{"docno":"KE00000726","docdate":"2025-03-04","customer_code":"0001008042","tax_id":"A005867022A","net_value":9051.72,"currency":"KES","doctype":"IN","vattotal":1448.28,"basedoc":"KE00000725","basecuin":"","items":[{"docno":"KE00000726","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":3.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":10500.00,"discount_percent":0}]},{"docno":"KE00000719","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":301724.14,"currency":"KES","doctype":"CN","vattotal":48275.86,"basedoc":"","basecuin":"","items":[{"docno":"KE00000719","item_no":10,"material":"000000200201000495","description":"Tebuconazole 430g/L SC 1L/D","quantity":100.000,"unit_price":3500.00,"vat_percent":16.000000000,"currency":"KES","hscode":"","linetotal":350000.00,"discount_percent":0}]},{"docno":"KE00000720","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":100000.00,"currency":"KES","doctype":"CN","vattotal":0,"basedoc":"","basecuin":"","items":[{"docno":"KE00000720","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":100.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":100000.00,"discount_percent":0}]}]
+2025-03-04 21:20:16.784 +03:00 [INF] Successfully retrieved 3 pending documents
+2025-03-04 21:20:16.786 +03:00 [INF] Found 3 pending documents.
+2025-03-04 21:20:16.788 +03:00 [INF] Starting processing for document KE00000726
+2025-03-04 21:20:16.791 +03:00 [INF] Starting fiscalization for document KE00000726
+2025-03-04 21:20:16.839 +03:00 [INF] Created command file: PC_KE00000726.txt
+2025-03-04 21:20:16.841 +03:00 [INF] Checking database for document KE00000726
+2025-03-04 21:20:16.850 +03:00 [INF] Checking sent folder for document KE00000726
+2025-03-04 21:20:16.851 +03:00 [INF] Checking fail folder for document KE00000726
+2025-03-04 21:20:17.854 +03:00 [INF] Waiting for response... Time elapsed: 1.0s
+2025-03-04 21:20:17.861 +03:00 [INF] Checking database for document KE00000726
+2025-03-04 21:20:17.892 +03:00 [INF] Successfully read response from DTR database for KE00000726
+2025-03-04 21:20:17.895 +03:00 [INF] Starting QR code generation for document KE00000726
+2025-03-04 21:20:18.576 +03:00 [INF] Generating QR code for document in qrcode service: KE00000726 with URL: https://itax.kra.go.ke/KRA-Portal/invoiceChk.htm?actionCode=loadPage&invoiceNo=00110408100000KE00000726
+2025-03-04 21:20:18.685 +03:00 [INF] Saved QR code to file: C:\FBtemp\QRCodes\QR_KE00000726_20250304212018.png
+2025-03-04 21:20:18.687 +03:00 [INF] Generated QR code for document KE00000726
+2025-03-04 21:20:18.694 +03:00 [INF] Start processing HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:18.696 +03:00 [INF] Sending HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:19.821 +03:00 [INF] Received HTTP response headers after 1122.6971ms - 201
+2025-03-04 21:20:19.823 +03:00 [INF] End processing HTTP request after 1129.1547ms - 201
+2025-03-04 21:20:19.834 +03:00 [INF] Successfully updated document KE00000726 in SAP
+2025-03-04 21:20:19.837 +03:00 [INF] Opening new database connection to C:\FBtemp\DB\ErrorLog.db
+2025-03-04 21:20:19.842 +03:00 [INF] Initializing database tables
+2025-03-04 21:20:19.845 +03:00 [INF] Database tables initialized successfully
+2025-03-04 21:20:19.847 +03:00 [INF] Database connection opened successfully
+2025-03-04 21:20:19.858 +03:00 [INF] Successfully logged completed document: KE00000726
+2025-03-04 21:20:19.861 +03:00 [INF] Document KE00000726 successfully processed and logged to completed documents
+2025-03-04 21:20:19.863 +03:00 [INF] Starting processing for document KE00000719
+2025-03-04 21:20:19.867 +03:00 [INF] Starting fiscalization for document KE00000719
+2025-03-04 21:20:19.877 +03:00 [INF] Logged new error for document KE00000719: Credit note must reference base invoice CUIN
+2025-03-04 21:20:19.879 +03:00 [ERR] Failed to fiscalize document KE00000719
+System.InvalidOperationException: Credit note must reference base invoice CUIN
+   at SAPS4HANA.TIMS.Devices.Devices.DTR.DTRCommunication.GenerateCommandFile(Document document) in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\Devices\DTR\DTRCommunication.cs:line 406
+   at SAPS4HANA.TIMS.Devices.Devices.DTR.DTRCommunication.FiscalizeDocument(Document document) in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Devices\Devices\DTR\DTRCommunication.cs:line 72
+2025-03-04 21:20:19.891 +03:00 [WRN] Document KE00000719 fiscalization failed: Credit note must reference base invoice CUIN
+2025-03-04 21:20:19.893 +03:00 [INF] Start processing HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:19.899 +03:00 [INF] Sending HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:20.329 +03:00 [INF] Received HTTP response headers after 426.7799ms - 201
+2025-03-04 21:20:20.331 +03:00 [INF] End processing HTTP request after 438.2482ms - 201
+2025-03-04 21:20:20.334 +03:00 [WRN] Failed to mark document KE00000719 as failed: {"TYPE":"S","ID":"ZFI","NUMBER":1,"MESSAGE":"Document KE00000719 created for fiscalization","LOG_NO":"","LOG_MSG_NO":0,"MESSAGE_V1":"KE00000719","MESSAGE_V2":"","MESSAGE_V3":"","MESSAGE_V4":"","PARAMETER":"","ROW":0,"FIELD":"","SYSTEM":""}
+2025-03-04 21:20:20.338 +03:00 [ERR] Failed to mark document KE00000719 as failed in SAP. Stopping processing.
+2025-03-04 21:20:20.341 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:20:30.352 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:20:30.354 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:20:30.357 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:30.361 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:30.820 +03:00 [INF] Received HTTP response headers after 454.5202ms - 200
+2025-03-04 21:20:30.822 +03:00 [INF] End processing HTTP request after 464.6878ms - 200
+2025-03-04 21:20:30.826 +03:00 [INF] Response status code: OK
+2025-03-04 21:20:30.828 +03:00 [INF] Raw response content: [{"docno":"KE00000720","docdate":"2025-02-25","customer_code":"0001008042","tax_id":"A005867022A","net_value":100000.00,"currency":"KES","doctype":"CN","vattotal":0,"basedoc":"","basecuin":"","items":[{"docno":"KE00000720","item_no":10,"material":"000000100000000102","description":"Glyphosate test","quantity":100.000,"unit_price":1000.00,"vat_percent":0,"currency":"KES","hscode":"","linetotal":100000.00,"discount_percent":0}]}]
+2025-03-04 21:20:30.832 +03:00 [INF] Successfully retrieved 1 pending documents
+2025-03-04 21:20:30.834 +03:00 [INF] Found 1 pending documents.
+2025-03-04 21:20:30.836 +03:00 [INF] Starting processing for document KE00000720
+2025-03-04 21:20:30.851 +03:00 [INF] Logged new error for document KE00000720: HSCode required for Line 10 with non-16% VAT
+2025-03-04 21:20:30.854 +03:00 [WRN] Document KE00000720 validation failed: HSCode required for Line 10 with non-16% VAT
+2025-03-04 21:20:30.858 +03:00 [INF] Start processing HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:30.861 +03:00 [INF] Sending HTTP request POST https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:31.298 +03:00 [INF] Received HTTP response headers after 435.3894ms - 201
+2025-03-04 21:20:31.305 +03:00 [INF] End processing HTTP request after 446.6963ms - 201
+2025-03-04 21:20:31.311 +03:00 [WRN] Failed to mark document KE00000720 as failed: {"TYPE":"S","ID":"ZFI","NUMBER":1,"MESSAGE":"Document KE00000720 created for fiscalization","LOG_NO":"","LOG_MSG_NO":0,"MESSAGE_V1":"KE00000720","MESSAGE_V2":"","MESSAGE_V3":"","MESSAGE_V4":"","PARAMETER":"","ROW":0,"FIELD":"","SYSTEM":""}
+2025-03-04 21:20:31.318 +03:00 [ERR] Failed to mark document KE00000720 as failed in SAP. Stopping processing.
+2025-03-04 21:20:31.326 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:20:41.342 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:20:41.350 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:20:41.364 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:41.368 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:41.815 +03:00 [INF] Received HTTP response headers after 443.6925ms - 204
+2025-03-04 21:20:41.822 +03:00 [INF] End processing HTTP request after 458.2104ms - 204
+2025-03-04 21:20:41.831 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:20:41.843 +03:00 [INF] Raw response content: 
+2025-03-04 21:20:41.848 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:20:41.853 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:20:41.859 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:20:51.873 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:20:51.875 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:20:51.879 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:51.881 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:20:52.330 +03:00 [INF] Received HTTP response headers after 446.4723ms - 204
+2025-03-04 21:20:52.335 +03:00 [INF] End processing HTTP request after 456.093ms - 204
+2025-03-04 21:20:52.338 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:20:52.342 +03:00 [INF] Raw response content: 
+2025-03-04 21:20:52.348 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:20:52.351 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:20:52.354 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:21:02.360 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:21:02.362 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:21:02.366 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:21:02.367 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:21:02.815 +03:00 [INF] Received HTTP response headers after 445.8042ms - 204
+2025-03-04 21:21:02.817 +03:00 [INF] End processing HTTP request after 451.6273ms - 204
+2025-03-04 21:21:02.819 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:21:02.822 +03:00 [INF] Raw response content: 
+2025-03-04 21:21:02.823 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:21:02.826 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:21:02.828 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:21:12.843 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:21:12.847 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:21:12.855 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:21:12.866 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:21:13.318 +03:00 [INF] Received HTTP response headers after 449.547ms - 204
+2025-03-04 21:21:13.323 +03:00 [INF] End processing HTTP request after 468.1665ms - 204
+2025-03-04 21:21:13.326 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:21:13.331 +03:00 [INF] Raw response content: 
+2025-03-04 21:21:13.332 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:21:13.335 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:21:13.338 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:21:23.351 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:21:23.362 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:21:23.387 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:21:23.394 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:21:23.844 +03:00 [INF] Received HTTP response headers after 442.0952ms - 204
+2025-03-04 21:21:23.856 +03:00 [INF] End processing HTTP request after 468.5185ms - 204
+2025-03-04 21:21:23.865 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:21:23.872 +03:00 [INF] Raw response content: 
+2025-03-04 21:21:23.878 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:21:23.880 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:21:23.883 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:21:33.888 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:21:33.889 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:21:33.894 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:21:33.897 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:21:34.353 +03:00 [INF] Received HTTP response headers after 452.903ms - 204
+2025-03-04 21:21:34.357 +03:00 [INF] End processing HTTP request after 463.0429ms - 204
+2025-03-04 21:21:34.360 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:21:34.364 +03:00 [INF] Raw response content: 
+2025-03-04 21:21:34.367 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:21:34.368 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:21:34.370 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:21:44.375 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:21:44.377 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:21:44.381 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:21:44.384 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:21:44.846 +03:00 [INF] Received HTTP response headers after 460.2155ms - 204
+2025-03-04 21:21:44.849 +03:00 [INF] End processing HTTP request after 468.1295ms - 204
+2025-03-04 21:21:44.852 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:21:44.854 +03:00 [INF] Raw response content: 
+2025-03-04 21:21:44.855 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:21:44.861 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:21:44.863 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:21:54.870 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:21:54.874 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:21:54.882 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:21:54.890 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:21:55.353 +03:00 [INF] Received HTTP response headers after 454.3079ms - 204
+2025-03-04 21:21:55.363 +03:00 [INF] End processing HTTP request after 480.136ms - 204
+2025-03-04 21:21:55.367 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:21:55.369 +03:00 [INF] Raw response content: 
+2025-03-04 21:21:55.378 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:21:55.383 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:21:55.388 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:22:05.473 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:22:05.582 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:22:05.600 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:22:05.619 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:22:06.097 +03:00 [INF] Received HTTP response headers after 442.3211ms - 204
+2025-03-04 21:22:06.105 +03:00 [INF] End processing HTTP request after 504.7704ms - 204
+2025-03-04 21:22:06.113 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:22:06.114 +03:00 [INF] Raw response content: 
+2025-03-04 21:22:06.118 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:22:06.120 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:22:06.126 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:22:16.132 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:22:16.134 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:22:16.137 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:22:16.141 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:22:16.588 +03:00 [INF] Received HTTP response headers after 442.5576ms - 204
+2025-03-04 21:22:16.597 +03:00 [INF] End processing HTTP request after 459.373ms - 204
+2025-03-04 21:22:16.602 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:22:16.605 +03:00 [INF] Raw response content: 
+2025-03-04 21:22:16.606 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:22:16.611 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:22:16.615 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:22:26.619 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:22:26.623 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:22:26.627 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:22:26.629 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:22:27.078 +03:00 [INF] Received HTTP response headers after 446.6867ms - 204
+2025-03-04 21:22:27.082 +03:00 [INF] End processing HTTP request after 454.9499ms - 204
+2025-03-04 21:22:27.084 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:22:27.086 +03:00 [INF] Raw response content: 
+2025-03-04 21:22:27.087 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:22:27.089 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:22:27.094 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:22:37.100 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:22:37.103 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:22:37.107 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:22:37.111 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:22:37.577 +03:00 [INF] Received HTTP response headers after 463.7074ms - 204
+2025-03-04 21:22:37.581 +03:00 [INF] End processing HTTP request after 474.1035ms - 204
+2025-03-04 21:22:37.587 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:22:37.592 +03:00 [INF] Raw response content: 
+2025-03-04 21:22:37.595 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:22:37.601 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:22:37.604 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:22:47.616 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:22:47.619 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:22:47.626 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:22:47.630 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:22:48.087 +03:00 [INF] Received HTTP response headers after 451.8628ms - 204
+2025-03-04 21:22:48.090 +03:00 [INF] End processing HTTP request after 463.5787ms - 204
+2025-03-04 21:22:48.093 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:22:48.094 +03:00 [INF] Raw response content: 
+2025-03-04 21:22:48.096 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:22:48.097 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:22:48.099 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:22:58.107 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:22:58.119 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:22:58.126 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:22:58.134 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:22:58.590 +03:00 [INF] Received HTTP response headers after 453.134ms - 204
+2025-03-04 21:22:58.596 +03:00 [INF] End processing HTTP request after 470.1509ms - 204
+2025-03-04 21:22:58.604 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:22:58.610 +03:00 [INF] Raw response content: 
+2025-03-04 21:22:58.618 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:22:58.622 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:22:58.628 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:23:08.632 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:23:08.633 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:23:08.637 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:23:08.640 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:23:09.094 +03:00 [INF] Received HTTP response headers after 450.8427ms - 204
+2025-03-04 21:23:09.095 +03:00 [INF] End processing HTTP request after 458.9836ms - 204
+2025-03-04 21:23:09.098 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:23:09.101 +03:00 [INF] Raw response content: 
+2025-03-04 21:23:09.102 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:23:09.103 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:23:09.106 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:23:19.110 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:23:19.111 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:23:19.114 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:23:19.118 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:23:19.561 +03:00 [INF] Received HTTP response headers after 441.811ms - 204
+2025-03-04 21:23:19.563 +03:00 [INF] End processing HTTP request after 448.9589ms - 204
+2025-03-04 21:23:19.566 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:23:19.567 +03:00 [INF] Raw response content: 
+2025-03-04 21:23:19.569 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:23:19.571 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:23:19.573 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:23:29.583 +03:00 [INF] Fetching pending documents...
+2025-03-04 21:23:29.587 +03:00 [INF] Fetching documents from S4HANA using URL: https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?sap-client=100&fromdate=20250101&todate=20250304
+2025-03-04 21:23:29.593 +03:00 [INF] Start processing HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:23:29.596 +03:00 [INF] Sending HTTP request GET https://172.17.22.38:44300/ZREST_FISCAL/FISCAL?*
+2025-03-04 21:23:30.065 +03:00 [INF] Received HTTP response headers after 466.2749ms - 204
+2025-03-04 21:23:30.123 +03:00 [INF] End processing HTTP request after 529.8103ms - 204
+2025-03-04 21:23:30.126 +03:00 [INF] Response status code: NoContent
+2025-03-04 21:23:30.128 +03:00 [INF] Raw response content: 
+2025-03-04 21:23:30.130 +03:00 [INF] No documents found (empty content)
+2025-03-04 21:23:30.132 +03:00 [INF] Found 0 pending documents.
+2025-03-04 21:23:30.134 +03:00 [INF] Waiting 10000ms before next poll...
+2025-03-04 21:23:35.984 +03:00 [INF] Application is shutting down...
+2025-03-04 21:23:35.987 +03:00 [INF] Configuration monitoring service stopped
+2025-03-04 21:23:35.991 +03:00 [ERR] Error in fiscalization worker loop
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at SAPS4HANA.TIMS.Service.Workers.FiscalizationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Service\Workers\FiscalizationWorker.cs:line 157
+2025-03-04 21:23:36.013 +03:00 [ERR] Critical error in fiscalization worker. Service stopping.
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at SAPS4HANA.TIMS.Service.Workers.FiscalizationWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\kra complete\Working 02 with qr code functionality continueing\SAPS4HANA.TIMS.Service\Workers\FiscalizationWorker.cs:line 162

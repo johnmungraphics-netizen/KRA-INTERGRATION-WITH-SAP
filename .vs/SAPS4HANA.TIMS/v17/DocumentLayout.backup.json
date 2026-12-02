@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\kra complete\\Working 02 with qr code functionality continueing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{154274F0-1611-4244-B044-7EB7586D2651}|SAPS4HANA.TIMS.Infrastructure\\SAPS4HANA.TIMS.Infrastructure.csproj|d:\\kra complete\\working 02 with qr code functionality continueing\\saps4hana.tims.infrastructure\\services\\documentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154274F0-1611-4244-B044-7EB7586D2651}|SAPS4HANA.TIMS.Infrastructure\\SAPS4HANA.TIMS.Infrastructure.csproj|solutionrelative:saps4hana.tims.infrastructure\\services\\documentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28B73BB-012A-46C6-9119-594F1A331AC0}|SAPS4HANA.TIMS.API\\SAPS4HANA.TIMS.API.csproj|d:\\kra complete\\working 02 with qr code functionality continueing\\saps4hana.tims.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28B73BB-012A-46C6-9119-594F1A331AC0}|SAPS4HANA.TIMS.API\\SAPS4HANA.TIMS.API.csproj|solutionrelative:saps4hana.tims.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BCECB8D-3A57-43D5-A1D9-792C3496C898}|SAPS4HANA.TIMS.Service\\SAPS4HANA.TIMS.Service.csproj|d:\\kra complete\\working 02 with qr code functionality continueing\\saps4hana.tims.service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BCECB8D-3A57-43D5-A1D9-792C3496C898}|SAPS4HANA.TIMS.Service\\SAPS4HANA.TIMS.Service.csproj|solutionrelative:saps4hana.tims.service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BCECB8D-3A57-43D5-A1D9-792C3496C898}|SAPS4HANA.TIMS.Service\\SAPS4HANA.TIMS.Service.csproj|d:\\kra complete\\working 02 with qr code functionality continueing\\saps4hana.tims.service\\appsettings.service.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1BCECB8D-3A57-43D5-A1D9-792C3496C898}|SAPS4HANA.TIMS.Service\\SAPS4HANA.TIMS.Service.csproj|solutionrelative:saps4hana.tims.service\\appsettings.service.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28B73BB-012A-46C6-9119-594F1A331AC0}|SAPS4HANA.TIMS.API\\SAPS4HANA.TIMS.API.csproj|d:\\kra complete\\working 02 with qr code functionality continueing\\saps4hana.tims.api\\appsettings.api.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C28B73BB-012A-46C6-9119-594F1A331AC0}|SAPS4HANA.TIMS.API\\SAPS4HANA.TIMS.API.csproj|solutionrelative:saps4hana.tims.api\\appsettings.api.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28B73BB-012A-46C6-9119-594F1A331AC0}|SAPS4HANA.TIMS.API\\SAPS4HANA.TIMS.API.csproj|d:\\kra complete\\working 02 with qr code functionality continueing\\saps4hana.tims.api\\controllers\\documentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28B73BB-012A-46C6-9119-594F1A331AC0}|SAPS4HANA.TIMS.API\\SAPS4HANA.TIMS.API.csproj|solutionrelative:saps4hana.tims.api\\controllers\\documentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28B73BB-012A-46C6-9119-594F1A331AC0}|SAPS4HANA.TIMS.API\\SAPS4HANA.TIMS.API.csproj|d:\\kra complete\\working 02 with qr code functionality continueing\\saps4hana.tims.api\\controllers\\configurationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28B73BB-012A-46C6-9119-594F1A331AC0}|SAPS4HANA.TIMS.API\\SAPS4HANA.TIMS.API.csproj|solutionrelative:saps4hana.tims.api\\controllers\\configurationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{503E2280-33F7-400F-B5D5-52BF77F56555}|SAPS4HANA.TIMS.Core\\SAPS4HANA.TIMS.Core.csproj|d:\\kra complete\\working 02 with qr code functionality continueing\\saps4hana.tims.core\\models\\documenttypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{503E2280-33F7-400F-B5D5-52BF77F56555}|SAPS4HANA.TIMS.Core\\SAPS4HANA.TIMS.Core.csproj|solutionrelative:saps4hana.tims.core\\models\\documenttypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.service.json",
+              "DocumentMoniker": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.Service\\appsettings.service.json",
+              "RelativeDocumentMoniker": "SAPS4HANA.TIMS.Service\\appsettings.service.json",
+              "ToolTip": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.Service\\appsettings.service.json",
+              "RelativeToolTip": "SAPS4HANA.TIMS.Service\\appsettings.service.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-04T17:38:13.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DocumentService.cs",
+              "DocumentMoniker": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.Infrastructure\\Services\\DocumentService.cs",
+              "RelativeDocumentMoniker": "SAPS4HANA.TIMS.Infrastructure\\Services\\DocumentService.cs",
+              "ToolTip": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.Infrastructure\\Services\\DocumentService.cs",
+              "RelativeToolTip": "SAPS4HANA.TIMS.Infrastructure\\Services\\DocumentService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAGUAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T14:26:49.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConfigurationController.cs",
+              "DocumentMoniker": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.API\\Controllers\\ConfigurationController.cs",
+              "RelativeDocumentMoniker": "SAPS4HANA.TIMS.API\\Controllers\\ConfigurationController.cs",
+              "ToolTip": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.API\\Controllers\\ConfigurationController.cs",
+              "RelativeToolTip": "SAPS4HANA.TIMS.API\\Controllers\\ConfigurationController.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAADwvzgBAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T14:26:20.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DocumentController.cs",
+              "DocumentMoniker": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.API\\Controllers\\DocumentController.cs",
+              "RelativeDocumentMoniker": "SAPS4HANA.TIMS.API\\Controllers\\DocumentController.cs",
+              "ToolTip": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.API\\Controllers\\DocumentController.cs",
+              "RelativeToolTip": "SAPS4HANA.TIMS.API\\Controllers\\DocumentController.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T17:59:52.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.API\\Program.cs",
+              "RelativeDocumentMoniker": "SAPS4HANA.TIMS.API\\Program.cs",
+              "ToolTip": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.API\\Program.cs",
+              "RelativeToolTip": "SAPS4HANA.TIMS.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T17:40:03.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.Service\\Program.cs",
+              "RelativeDocumentMoniker": "SAPS4HANA.TIMS.Service\\Program.cs",
+              "ToolTip": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.Service\\Program.cs",
+              "RelativeToolTip": "SAPS4HANA.TIMS.Service\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T17:41:38.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.api.json",
+              "DocumentMoniker": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.API\\appsettings.api.json",
+              "RelativeDocumentMoniker": "SAPS4HANA.TIMS.API\\appsettings.api.json",
+              "ToolTip": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.API\\appsettings.api.json",
+              "RelativeToolTip": "SAPS4HANA.TIMS.API\\appsettings.api.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-04T17:39:21.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DocumentTypes.cs",
+              "DocumentMoniker": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.Core\\Models\\DocumentTypes.cs",
+              "RelativeDocumentMoniker": "SAPS4HANA.TIMS.Core\\Models\\DocumentTypes.cs",
+              "ToolTip": "D:\\kra complete\\Working 02 with qr code functionality continueing\\SAPS4HANA.TIMS.Core\\Models\\DocumentTypes.cs",
+              "RelativeToolTip": "SAPS4HANA.TIMS.Core\\Models\\DocumentTypes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T14:46:57.48Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
